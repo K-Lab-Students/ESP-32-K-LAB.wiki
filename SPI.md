@@ -1,6 +1,5 @@
 * Теория SPI
 * Пример подключения
 
-###Ref
-
+### Ref
 https://randomnerdtutorials.com/esp32-spi-communication-arduino/
